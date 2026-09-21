@@ -23,7 +23,7 @@ Full-Stack Software Developer. I build the business modules companies actually a
 
 *Software startup — joined on day one and grew with it from the first product to live clients.*
 
-- **Barakat** — offline-first point-of-sale and ERP for retail shops *(2026)*
+- **Barakat** — offline-first point-of-sale and ERP for retail shops *(2026 – current)*
   - Windows desktop POS app (Electrobun, Bun, React, Tailwind CSS, SQLite) that keeps selling with no internet and syncs when back online, integrated with receipt printers, barcode scanners and electronic scales; plus promotions, bundles, loyalty and shift reports.
   - Back-office modules on ERPNext in Python (sales accounting, payroll, attendance, roles and permissions) and a React admin app in Arabic, English and Hebrew.
   - REST API (Bun, Elysia) between the admin app and the ERP, documented with Swagger and tested with Postman.
@@ -31,8 +31,8 @@ Full-Stack Software Developer. I build the business modules companies actually a
 - **Clinic Booking SaaS with AI agent** *(2026)*
   - Multi-tenant clinic platform: NestJS API, PostgreSQL with row-level security per clinic, Next.js + Tailwind CSS front end.
   - AI agent that talks to patients by voice and chat (LiveKit, ElevenLabs), running on 12 callable tools to check availability, book, reschedule and cancel, with hand-off to a human.
-- **IzERP / Al Muzn** — field-sales ERP for a distributor *(2026 – current)*
-  - Part of the team building the offline-first field and office apps and their sync service.
+- **IzERP / Al-Muzn** — sales representative app and ERP for a distributor *(2026 – current)*
+  - Part of the team building the offline-first app sales representatives use in the field to take orders, deliver and collect payments, plus the office app and its sync to the ERP.
 - **[Baraka](https://barakaos.com)** — cloud POS for restaurants and retail stores *(2025)*
   - Inventory service (Node.js, Express, PostgreSQL) with Swagger docs and Jest tests; screens built from our designer's Figma designs.
   - Event-driven flows on AWS EventBridge with retries and an SQS dead-letter queue.
