@@ -1,4 +1,4 @@
-[![Osama Tbaileh, Software Engineer](https://raw.githubusercontent.com/OsamaTbaileh/OsamaTbaileh/master/profile_header.gif)](https://www.linkedin.com/in/osamatbaileh/)
+[![Osama Tbaileh, Software Engineer](https://raw.githubusercontent.com/Osama-Tbaileh/Osama-Tbaileh/main/profile_header.gif)](https://www.linkedin.com/in/osamatbaileh/)
 
 <div align="center">
 
